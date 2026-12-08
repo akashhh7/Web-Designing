@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Student Registration From</h1>
+    <hr>
+    <br>
+    <form method="post" action="submit.html" align="center">
+        <div>
+            <label for="Full Name">Full Name :</label>
+            <input type="text" name="full name" placeholder="Enter Your Full Name" required>
+        </div>
+        <br>
+        <div>
+            <label for="Email">E-mail :</label>
+            <input type="text" name="Email" placeholder="Enter Your E-mail Address" required>
+        </div>
+        <br>
+        <div>
+            <label for="Password">Password :</label>
+            <input type="password" name="Password" placeholder="Enter Password" required>
+        </div>
+        <br>
+        <div>
+            <label for="Gender">Gender : </label>
+            <input type="radio" name="Gender" value="male" placeholder="Male" required>Male
+            <input type="radio" name="Gender" value="female" placeholder="Femle"required>Female
+            <input type="radio" name="Gender" value="other" placeholder="Other" required>Other
+        </div>
+        <br>
+        <div>
+            <label for="Course">Course : </label>
+            <select name="Course" id="Course" required>
+                <option value="Course">Select Course</option>
+                <option value="BTech">BTech</option>
+                <option value="MTech">MTech</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="Contact">Contact : </label>
+            <input type="tel" name="Contact" placeholder="Enter Phone Number">
+        </div>
+        <br>
+        <div>
+            <label for="Address">Address :</label>
+            <br>
+            <textarea name="Address" rows="4" cols="40" placeholder="Enter Your Address"></textarea>
+        </div>
+        <br>
+        <div>
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+        </div>
+    </form>
+    <hr><br>
+    <footer align="center">
+        &copy; 2026 Studet Registration Portal
+    </footer>
+</body>
+</html>
