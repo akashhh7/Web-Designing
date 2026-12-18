@@ -83,3 +83,10 @@ body {
         height: 180px;
     }
 }
+.footer{
+    margin-top: 20px;
+    text-align: center;
+}
+.footer p {
+    margin: 4px 0;
+}

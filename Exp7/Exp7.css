@@ -1,9 +1,12 @@
 body{
     margin: 20px 2%;
+    font-family: "Times New Roman", serif;
+}
+
+.content-box {
     border: 2px solid black;
     padding: 4px 8px 42px;
     min-height: 160px;
-    font-family: "Times New Roman", serif;
 }
 
 header{
@@ -59,4 +62,13 @@ header span{
 
 .clear {
     clear: both;
+}
+.footer {
+    text-align: center;
+    margin-top: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.footer p {
+    margin: 4px 0;
 }
