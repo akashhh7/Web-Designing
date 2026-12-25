@@ -30,6 +30,7 @@ body {
     width: 290px;
     height: auto;
     border-radius: 6px;
+    margin: 0 auto;
 }
 .product-image{
     width: 100%;
