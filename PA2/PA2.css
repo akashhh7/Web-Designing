@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    padding: 30px 16px;
+    background: #f2f8f4;
+    color: #31483d;
+    font-family: Arial, sans-serif;
+}
+.booking-card {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #e7f3ec;
+    border-top: 4px solid #bd634e;
+}
+h1 {
+    color: #9a5145;
+    text-align: center;
+    font-size: 22px;
+    margin: 4px 0 22px;
+}
+h2 {
+    font-size: 15px;
+    margin: 18px 0 10px;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 18px;
+}
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+.form-group input,
+.form-group select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #9eafa4;
+    border-radius: 4px;
+    background: #f8fcf9;
+}
+.room-type {
+    grid-column: 1 / 3;
+}
+.button {
+    text-align: center;
+    margin-top: 20px;
+}
+button {
+    padding: 9px 18px;
+    color: white;
+    background: #b94c3d;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.reset-button {
+    color: #444;
+    background: #e0e3df;
+}
+@media (max-width: 500px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .room-type {
+        grid-column: 1;
+    }
+}
